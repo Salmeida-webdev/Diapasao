@@ -4,7 +4,7 @@
   "bindings": [
     {"type":"d1","name":"DB","id":"6fdb6f01-58c6-4808-a60d-eae363b7ce7d"},
     {"type":"r2_bucket","name":"BUCKET","bucket_name":"diapasao-files"},
-    {"type":"plain_text","name":"APP_ORIGIN","text":"https://diapasao.netlify.app"},
+    {"type":"plain_text","name":"APP_ORIGIN","text":"https://diapasao-lmx.netlify.app"},
     {"type":"plain_text","name":"DEMO_ENABLED","text":"true"}
   ],
   "observability":{"enabled":true}
