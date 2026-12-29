@@ -1,0 +1,10 @@
+dist/
+node_modules/
+.local-diapasao.sqlite*
+.netlify/
+.wrangler/
+.env*
+.dev.vars*
+*.tar.gz
+
+dist-worker/

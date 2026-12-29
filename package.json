@@ -1,0 +1,17 @@
+{
+  "name": "diapasao",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh && node scripts/build-worker.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "npm run build && node scripts/dev.mjs",
+    "test": "npm run build && node tests/integration.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anybody": "^6.0.1",
+    "@fontsource/hanken-grotesk": "^6.0.1",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

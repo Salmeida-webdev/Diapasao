@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import worker from '../dist-worker/worker.mjs';
+assert.equal(typeof worker.fetch,'function');
+assert.equal(typeof worker.scheduled,'function');
+const html=readFileSync('dist/index.html','utf8'),headers=readFileSync('dist/_headers','utf8');
+assert.match(html, /<script src="\/app\.[a-f0-9]+\.js" integrity="sha256-[^"]+" defer>/);
+assert.match(headers, /'strict-dynamic'/);
+assert.ok(!html.includes('/* SCRIPT */'));
+console.log('OK: artefatos estáticos, CSP e Worker ESM.');
